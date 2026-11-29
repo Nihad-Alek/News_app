@@ -1,10 +1,3 @@
-from fastapi import FastAPI
-from app import router
-
-app = FastAPI()
-
-app.include_router(router)
-
 import os
 import sys
 from dotenv import load_dotenv
